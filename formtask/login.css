@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    background-color: rgb(210, 30, 195);
+    justify-content: center;
+    padding-left: 100px;
+}
+
+body {
+    border: solid black 2px;
+    width: 350px;
+    height: 300px;
+    margin: 5rem;
+}
+label {
+    margin-bottom: 5rem;
+    margin-top: 8rem;
+     margin-left: 10px;
+     font-size: 20px;
+}
+input {
+    height: 25px;
+    margin-left: 10px;
+    width: 300px;
+    height: 30px;
+}
+
+.lab2 {
+    padding-right: 5px;
+}
+ 
+button {
+     height: 40px;
+    width: 150px;
+    margin-left: 60px;
+    border-radius: 5px;
+    background-color: rgb(255, 0, 140);
+    margin-bottom: 30px;
+    margin-top: 30px;
+
+}
+p {
+    margin-left: 10px;
+}
+
+.div2 {
+    background-color: bisque;
+}
